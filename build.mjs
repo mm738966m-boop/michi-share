@@ -8,7 +8,7 @@ import { webcrypto as crypto } from 'node:crypto';
 const PW = process.argv[2];
 if (!PW) { console.error('鍵を引数に'); process.exit(1); }
 const ROOT = dirname(fileURLToPath(import.meta.url));
-const SITE = 'https://mm738966m-boop.github.io/michi-share/';
+const SITE = 'https://go.fulfull.jp/michi-share/';
 const PAGES = [
   { src: 'src/college_1029.html', out: 'college/index.html', title: '金融AIカレッジの今', ogTitle: '金融AIカレッジの今', ogDesc: 'LP・診断・会員サイト・LINEの流れまで、今の全体像', og: 'og.png' },
   { src: 'src/dairiten_1029.html', out: 'dairiten/index.html', title: '認定講師と代理店の流れ', ogTitle: 'これから作るもの：認定講師と代理店の流れ', ogDesc: '士業・弁護士・コンサルが、会社にAI研修を届ける仕組み（準備中の計画）', og: 'og_dairiten.png' },
